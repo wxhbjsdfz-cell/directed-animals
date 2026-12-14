@@ -1,0 +1,15 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+✔ [1768/1775] Built Wall.Layers (8.1s)
+✔ [1769/1775] Built Wall.Points (2.9s)
+✔ [1770/1775] Built Wall.Gas (3.1s)
+✔ [1771/1775] Built Wall.Coordinates (2.9s)
+✔ [1772/1775] Built Wall.Interval (3.0s)
+✔ [1773/1775] Built Wall.Limit (2.5s)
+✔ [1774/1775] Built Wall (2.2s)
+Build completed successfully (1775 jobs).
+'Wall.A011791' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.polynomial_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.A011792' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.polynomial_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AllResults with --fresh
+Fresh kernel replay passed.
